@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Unitconverter.iml" filepath="$PROJECT_DIR$/Unitconverter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/book_record_management.iml" filepath="$PROJECT_DIR$/book_record_management.iml" />
     </modules>
   </component>
 </project>
